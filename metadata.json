@@ -1,0 +1,6 @@
+{
+  "name": "Stitches by NGO",
+  "description": "An elegant, bespoke fashion design portfolio, collections showcase, and consultation booking platform for Stitches by NGO.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
